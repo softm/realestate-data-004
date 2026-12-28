@@ -1,18 +1,13 @@
 {
   "schemaVersion": 1,
   "repository": "softm/realestate-data-004",
-  "runId": "52296611496",
-  "runUrl": "https://github.com/softm/realestate-data-004/actions/runs/52296611496",
-  "status": "idle",
-  "collectionStatus": "partial",
+  "runId": "52299116743",
+  "runUrl": "https://github.com/softm/realestate-data-004/actions/runs/52299116743",
+  "status": "running",
+  "collectionStatus": "running",
   "event": "workflow_dispatch",
-  "startedAt": "2026-12-28T12:39:32.859529+00:00",
-  "finishedAt": "2026-12-28T12:50:07.509824+00:00",
-  "updatedAt": "2026-12-28T12:53:44.033589+00:00",
-  "expiresAt": null,
-  "requests": 128,
-  "success": 98,
-  "failed": 26,
-  "stopReason": "TIME_BUDGET",
-  "message": "정상 종료 · 다음 실행 대기"
+  "startedAt": "2026-12-28T12:55:01.796946+00:00",
+  "updatedAt": "2026-12-28T12:55:01.796946+00:00",
+  "expiresAt": "2026-12-28T13:20:01.796946+00:00",
+  "message": "실제 수집 실행 중"
 }
